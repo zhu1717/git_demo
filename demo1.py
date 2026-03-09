@@ -12,6 +12,7 @@ class WaveletInspiredAttention(nn.Module):
         self.bg_conv = nn.Conv2d(in_channels, in_channels, 1)
         self.sigmoid = nn.Sigmoid()
 
+
     def forward(self, x):
         # --- 步骤 1：频域解耦 ---
         x_low = self.low_pass(x)      # 低频分量：提取大面积雾霾、模糊拖影和背景
@@ -28,3 +29,8 @@ class WaveletInspiredAttention(nn.Module):
         # 用背景掩码进一步过滤前景，加上 x 原图(残差连接)是为了防止训练初期梯度消失
         x_out = x_fg * a_bg + x
         return x_ou
+    
+    #检测一下再次保存上传git
+    <body>
+demo
+<demo>
